@@ -1,5 +1,18 @@
 # NyaTerm fork notes
 
+## Upstream synchronization (2026-12-13)
+
+Branch: `nyaterm`. Base: `alacritty/alacritty@3eb15387addf2861e07fbc02c3aa628725199333`.
+Previous tip `9ea4d170099ccd27aa15edbfc51af461e432f701` retained at `backup/nyaterm-20261213`.
+
+Keep all grid observation and history patches alongside the upstream
+CSI 1 J fix. Retain both the erase-above and alternate-screen regressions.
+
+Linux x86_64, Rust 1.100.1: cargo test -p alacritty_terminal passed
+(141 unit tests, 45 reference tests, one doctest).
+
+## Previous notes
+
 ## Upstream synchronization (2026-11-25)
 
 - Upstream base: `791efff6d74c66bee390c259e322626ca93aadb6` (alacritty/alacritty, master).
