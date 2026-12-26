@@ -223,3 +223,12 @@ pre-existing `clippy::question_mark` errors in `tty/unix.rs` already recorded
 above. Re-running with `-- --cap-lints warn` passed with only those three warnings.
 The new test file was formatted without rewriting upstream sources. Windows and
 macOS runtime behavior was not exercised locally.
+
+## 2026-12-26 upstream synchronization
+
+Branch nyaterm follows upstream 407c3980a89f5e938d0bc3facfa2222fe0af2a79.
+Previous head df680099a3843f3878ca173648e2e99cb665d166 is retained at backup/nyaterm-sync-20261226-df680099a384.
+
+Carry grid observation, scrolling and erase policies across the terminal update.
+
+Validation on Linux x86_64 with Rust 1.100.1. cargo test -p alacritty_terminal passed 191 tests including reference terminals. Stable rustfmt reports upstream formatting differences. Clippy still denies the three pre-existing question_mark lints in tty/unix.rs.
